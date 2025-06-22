@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598320935152",
+    "project_id": "foodfacts-e047c",
+    "storage_bucket": "foodfacts-e047c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598320935152:android:846e7c383adf661ea55235",
+        "android_client_info": {
+          "package_name": "com.example.foodfacts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnyigU_3ff3r6mrHvkq-GctUrDhQ7kSkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
